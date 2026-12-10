@@ -111,6 +111,23 @@ A simplified motor model was used to evaluate the controller's ability to reach 
 
 ![PID Motor Speed Control Simulation](results/pid_motor_speed_simulation.png)
 
+## Sensor Fusion – GPS and Kalman Filter
+
+A simplified sensor fusion module was developed to improve UGV position estimation using a Kalman Filter.
+
+The simulation includes:
+
+- GPS position measurements with simulated noise.
+- Motion prediction using a constant-velocity model.
+- Kalman Filter prediction and correction steps.
+- Position estimation and noise reduction.
+- Comparison between true, GPS-measured, and estimated positions.
+
+The simulation demonstrates how sensor fusion can improve position estimation for autonomous mobile robots.
+
+![Sensor Fusion Simulation](results/sensor_fusion_simulation.png)
+
+
 ## Development Roadmap
 
 - [ ] Define the robotic system architecture.
