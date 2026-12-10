@@ -1,0 +1,105 @@
+# Autonomous UGV – Intelligent Mobile Robotics
+
+
+
+
+\
+
+
+## Overview
+
+Autonomous UGV is a robotics engineering project focused on the development of an intelligent Unmanned Ground Vehicle capable of autonomous navigation, obstacle detection and avoidance, and multi-sensor integration.
+
+The project aims to develop a modular robotic architecture combining LiDAR, GPS, and IMU sensors to achieve reliable localization, environmental perception, and autonomous mobility.
+
+Development will initially focus on software architecture and simulation, followed by potential hardware implementation.
+
+## Project Objectives
+
+- Develop an autonomous mobile robot architecture.
+- Implement LiDAR-based obstacle detection and avoidance.
+- Integrate GPS and IMU sensors for localization.
+- Explore sensor fusion techniques using an Extended Kalman Filter (EKF).
+- Implement autonomous waypoint navigation.
+- Develop path planning and motion control algorithms.
+- Evaluate the system through simulation and testing.
+
+## System Architecture
+
+The proposed architecture consists of five main modules:
+
+1. **Perception:** Environmental sensing using LiDAR.
+2. **Localization:** Position and orientation estimation using GPS, IMU, and odometry.
+3. **Sensor Fusion:** Combining measurements using filtering techniques.
+4. **Navigation:** Waypoint following and path planning.
+5. **Motion Control:** Motor control and obstacle avoidance.
+
+## Proposed Technologies
+
+| Category            | Technologies           |
+| ------------------- | ---------------------- |
+| Programming         | Python, C++            |
+| Robotics Middleware | ROS 2                  |
+| Simulation          | Gazebo                 |
+| Visualization       | RViz2                  |
+| Perception          | LiDAR                  |
+| Localization        | GPS, IMU               |
+| Sensor Fusion       | Extended Kalman Filter |
+| Version Control     | Git, GitHub            |
+
+## Repository Structure
+
+```text
+Autonomous-UGV-Robotics/
+│
+├── docs/
+│   ├── architecture/
+│   └── images/
+│
+├── src/
+│   ├── sensors/
+│   ├── localization/
+│   ├── navigation/
+│   ├── obstacle_avoidance/
+│   └── control/
+│
+├── simulation/
+│   ├── worlds/
+│   ├── models/
+│   └── launch/
+│
+├── config/
+├── tests/
+├── results/
+│
+├── requirements.txt
+├── .gitignore
+└── README.md
+```
+
+## Development Roadmap
+
+- [ ] Define the robotic system architecture.
+- [ ] Set up the development environment.
+- [ ] Create the robot model and simulation environment.
+- [ ] Implement sensor integration.
+- [ ] Develop LiDAR-based obstacle detection.
+- [ ] Implement localization and sensor fusion.
+- [ ] Develop autonomous waypoint navigation.
+- [ ] Implement path planning and motion control.
+- [ ] Perform simulation and performance evaluation.
+- [ ] Document results and prepare hardware implementation.
+
+## Project Status
+
+**Current Phase:** Initial project setup and architecture design.
+
+This project is under active development. Implementation, simulation results, and performance evaluations will be documented as development progresses.
+
+## Author
+
+**Mohamed Raslen Chebbi**
+
+Mechatronics & R&D Engineer | Robotics | AI & Intelligent Systems
+
+GitHub: [mohamedraslenchebbi-source](https://github.com/mohamedraslenchebbi-source)
