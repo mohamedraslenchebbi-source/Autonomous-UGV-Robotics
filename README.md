@@ -77,6 +77,23 @@ Autonomous-UGV-Robotics/
 └── README.md
 ```
 
+## Obstacle Avoidance Simulation
+
+A geometric path-planning simulation was developed to demonstrate autonomous obstacle avoidance for the differential-drive UGV.
+
+The simulation includes:
+
+- Robot starting position and target destination.
+- Circular obstacle detection environment.
+- Safety zone around the obstacle.
+- Tangent-based geometric path planning.
+- Entry and exit tangent points.
+- Trajectory visualization using Matplotlib.
+
+The robot follows a planned path around the safety zone to reach its target.
+
+![Obstacle Avoidance Simulation](results/obstacle_avoidance_simulation.png)
+
 ## Development Roadmap
 
 - [ ] Define the robotic system architecture.
