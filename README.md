@@ -128,6 +128,35 @@ The simulation demonstrates how sensor fusion can improve position estimation fo
 ![Sensor Fusion Simulation](results/sensor_fusion_simulation.png)
 
 
+## A* Autonomous Path Planning
+
+An A* path planning algorithm was implemented for autonomous UGV navigation.
+
+The module includes:
+
+- 2D occupancy grid representation.
+- Euclidean distance heuristic.
+- 8-directional movement.
+- Diagonal obstacle-corner collision prevention.
+- Optimal path search using movement costs.
+- Path visualization with Matplotlib.
+- Unit tests covering pathfinding and obstacle avoidance.
+
+The simulation demonstrates how an autonomous mobile robot can find a collision-free path between a starting position and a target.
+
+### Simulation Result
+
+![A* Path Planning](results/a_star_path_planning.png)
+
+### Unit Tests
+
+Three unit tests successfully validate:
+
+- Path existence.
+- Obstacle avoidance.
+- No-path detection.
+
+
 ## Development Roadmap
 
 - [ ] Define the robotic system architecture.
