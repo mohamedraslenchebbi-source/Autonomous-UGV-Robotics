@@ -94,6 +94,23 @@ The robot follows a planned path around the safety zone to reach its target.
 
 ![Obstacle Avoidance Simulation](results/obstacle_avoidance_simulation.png)
 
+## PID Motor Speed Controller
+
+A PID-based motor speed controller was implemented to regulate the speed of the UGV's motors.
+
+The controller includes:
+
+- Proportional (P) control.
+- Integral (I) control.
+- Derivative (D) control.
+- Configurable PID gains (Kp, Ki, Kd).
+- Output limits.
+- Motor speed response simulation.
+
+A simplified motor model was used to evaluate the controller's ability to reach a target speed.
+
+![PID Motor Speed Control Simulation](results/pid_motor_speed_simulation.png)
+
 ## Development Roadmap
 
 - [ ] Define the robotic system architecture.
