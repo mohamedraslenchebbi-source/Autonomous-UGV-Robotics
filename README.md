@@ -208,6 +208,61 @@ A* explored approximately 59% fewer nodes than Dijkstra while finding a path wit
 
 ![Algorithm Performance](results/algorithm_performance_comparison.png)
 
+
+
+## Wheel Odometry – UGV Localization
+
+A differential-drive wheel odometry module was developed to estimate the UGV's position and orientation from wheel angular velocities.
+
+### Features
+
+- Differential-drive kinematic model.
+- Left and right wheel velocity calculations.
+- Linear and angular velocity estimation.
+- Position and orientation tracking.
+- Trajectory simulation with straight motion and turning phases.
+- Unit testing for different motion scenarios.
+
+### Simulation Results
+
+The simulation illustrates the estimated UGV trajectory during straight-line motion, left turns, and right turns.
+
+![Wheel Odometry Simulation](results/wheel_odometry_simulation.png)
+
+## Wheel Odometry, IMU and Sensor Fusion
+
+A localization module was developed to estimate the UGV's position and orientation using wheel odometry and simulated IMU measurements.
+
+### Features
+
+- Differential-drive wheel odometry.
+- Simulated gyroscope measurements with noise and bias.
+- Complementary filter for odometry and IMU fusion.
+- Orientation estimation and drift reduction.
+- Trajectory and orientation comparison.
+- Unit testing for localization components.
+
+### Experimental Results
+
+The simulation compares the true orientation, wheel odometry, IMU gyroscope, and fused orientation.
+
+| Estimation | Final Orientation |
+|---|---:|
+| True Orientation | 22.92° |
+| Wheel Odometry | 22.92° |
+| IMU Gyroscope | 33.68° |
+| Odometry + IMU Fusion | 25.75° |
+
+The complementary filter reduced the IMU orientation error by approximately 73.7% in this simulation.
+
+### Simulation
+
+![Odometry and IMU Fusion](results/odometry_imu_fusion.png)
+
+### Unit Testing
+
+All 11 localization unit tests passed successfully.
+
 ## Author
 
 **Mohamed Raslen Chebbi**
