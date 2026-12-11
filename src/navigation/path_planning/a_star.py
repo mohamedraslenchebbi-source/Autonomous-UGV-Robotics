@@ -4,10 +4,12 @@ import math
 
 
 class AStarPlanner:
+
     def __init__(self, grid):
         self.grid = grid
         self.rows = len(grid)
         self.cols = len(grid[0])
+        self.explored_nodes = 0
 
     def heuristic(self, a, b):
         return math.sqrt(
@@ -36,7 +38,7 @@ class AStarPlanner:
             ):
                 continue
 
-            # Prevent diagonal movement through obstacle corners
+            # Prevent diagonal corner collisions
             if dr != 0 and dc != 0:
                 if (
                     self.grid[node[0] + dr][node[1]] == 1
@@ -49,6 +51,8 @@ class AStarPlanner:
         return neighbors
 
     def plan(self, start, goal):
+        self.explored_nodes = 0
+
         if not self.is_valid(start) or not self.is_valid(goal):
             return None
 
@@ -58,8 +62,16 @@ class AStarPlanner:
         g_score = {start: 0}
         f_score = {start: self.heuristic(start, goal)}
 
+        explored = set()
+
         while open_set:
             _, current = heapq.heappop(open_set)
+
+            if current in explored:
+                continue
+
+            explored.add(current)
+            self.explored_nodes = len(explored)
 
             if current == goal:
                 path = [current]
@@ -71,6 +83,9 @@ class AStarPlanner:
                 return path[::-1]
 
             for neighbor in self.get_neighbors(current):
+                if neighbor in explored:
+                    continue
+
                 step_cost = math.sqrt(2) if (
                     neighbor[0] != current[0]
                     and neighbor[1] != current[1]
@@ -81,6 +96,7 @@ class AStarPlanner:
                 if tentative_g < g_score.get(neighbor, float("inf")):
                     came_from[neighbor] = current
                     g_score[neighbor] = tentative_g
+
                     f_score[neighbor] = (
                         tentative_g + self.heuristic(neighbor, goal)
                     )

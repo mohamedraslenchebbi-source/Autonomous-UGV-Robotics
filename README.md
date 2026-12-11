@@ -176,6 +176,38 @@ Three unit tests successfully validate:
 
 This project is under active development. Implementation, simulation results, and performance evaluations will be documented as development progresses.
 
+
+
+## Dijkstra vs A* Algorithm Comparison
+
+A comparative evaluation of Dijkstra's algorithm and A* was performed using a 20x20 occupancy grid with static obstacles.
+
+The experiment compares:
+
+- Optimal path cost.
+- Number of explored nodes.
+- Average execution time over 100 runs.
+- Execution time standard deviation.
+
+### Experimental Results
+
+| Metric | Dijkstra | A* |
+|---|---:|---:|
+| Path Cost | 25.9 | 25.9 |
+| Explored Nodes | 366 | 150 |
+| Average Execution Time | 0.6147 ms | 0.2948 ms |
+| Standard Deviation | 0.0070 ms | 0.0098 ms |
+
+A* explored approximately 59% fewer nodes than Dijkstra while finding a path with the same cost.
+
+### Path Planning Comparison
+
+![Dijkstra vs A*](results/dijkstra_vs_astar.png)
+
+### Performance Comparison
+
+![Algorithm Performance](results/algorithm_performance_comparison.png)
+
 ## Author
 
 **Mohamed Raslen Chebbi**
@@ -183,3 +215,4 @@ This project is under active development. Implementation, simulation results, an
 Mechatronics & R&D Engineer | Robotics | AI & Intelligent Systems
 
 GitHub: [mohamedraslenchebbi-source](https://github.com/mohamedraslenchebbi-source)
+
