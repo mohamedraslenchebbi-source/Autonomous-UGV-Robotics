@@ -263,6 +263,40 @@ The complementary filter reduced the IMU orientation error by approximately 73.7
 
 All 11 localization unit tests passed successfully.
 
+
+## Occupancy Grid Mapping and LiDAR Simulation
+
+A simulated 2D LiDAR-based mapping system was developed for the Autonomous UGV project.
+
+### Features
+
+- 2D Occupancy Grid representation.
+- Simulated 360-degree LiDAR sensor.
+- Obstacle detection using ray casting.
+- Robot trajectory simulation.
+- Multi-scan LiDAR integration.
+- Progressive occupancy map construction.
+- Visualization of the ground-truth environment and estimated map.
+
+### Simulation Results
+
+| Metric | Result |
+|---|---:|
+| LiDAR scans | 10 |
+| Total LiDAR rays | 3,600 |
+| Detected occupied cells | 18 |
+| Explored free cells | 755 |
+| Unit tests passed | 13/13 |
+
+### Visualization
+
+![LiDAR Multi-Scan Mapping](results/multi_scan_mapping.png)
+
+The simulation demonstrates how multiple LiDAR scans collected from different robot positions can be integrated into a shared occupancy grid.
+
+Note: This is a simulated mapping system. It does not yet implement full SLAM or real-world LiDAR integration.
+
+
 ## Author
 
 **Mohamed Raslen Chebbi**
