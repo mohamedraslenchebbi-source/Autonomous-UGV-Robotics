@@ -297,6 +297,49 @@ The simulation demonstrates how multiple LiDAR scans collected from different ro
 Note: This is a simulated mapping system. It does not yet implement full SLAM or real-world LiDAR integration.
 
 
+## Monte Carlo Localization (MCL)
+
+A particle filter-based localization system was developed to estimate the pose of the Autonomous UGV in a simulated environment.
+
+### Features
+
+- Particle initialization around an estimated robot pose.
+- Motion prediction with Gaussian noise.
+- Measurement-based particle weighting.
+- Particle resampling.
+- Robot pose estimation (X, Y, Theta).
+- Localization error evaluation using RMSE.
+- Estimated trajectory and orientation visualization.
+
+### Particle Filter Architecture
+
+The localization system implements five main operations:
+
+1. **Initialization:** Generates particles around an initial pose.
+2. **Prediction:** Updates particle positions using the robot motion model.
+3. **Weight Update:** Assigns particle weights according to simulated position measurements.
+4. **Resampling:** Selects particles according to their normalized weights.
+5. **Pose Estimation:** Computes the estimated robot position and orientation.
+
+### Simulation Results
+
+| Metric | Result |
+|---|---:|
+| Number of particles | 500 |
+| Position RMSE | 0.0857 m |
+| Mean localization error | 0.0747 m |
+| Final localization error | 0.0585 m |
+| Estimated orientation | 57.40° |
+| Unit tests passed | 12/12 |
+
+### Visualization
+
+![Monte Carlo Localization Simulation](results/mcl_simulation.png)
+
+The simulation demonstrates particle-based robot localization and trajectory estimation under noisy motion and simulated position measurements.
+
+**Note:** This is an initial MCL simulation using synthetic X/Y position measurements. LiDAR-based localization against a known occupancy map is planned as a future development.
+
 ## Author
 
 **Mohamed Raslen Chebbi**
