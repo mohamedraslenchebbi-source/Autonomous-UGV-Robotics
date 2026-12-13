@@ -340,6 +340,39 @@ The simulation demonstrates particle-based robot localization and trajectory est
 
 **Note:** This is an initial MCL simulation using synthetic X/Y position measurements. LiDAR-based localization against a known occupancy map is planned as a future development.
 
+
+## LiDAR-Based Monte Carlo Localization
+
+An enhanced particle filter-based localization system integrating simulated LiDAR measurements with a known occupancy grid map.
+
+### Features
+
+- Simulated 2D LiDAR sensor.
+- Ray-casting-based measurement prediction.
+- Particle-based robot localization.
+- LiDAR measurement likelihood evaluation.
+- Particle weighting and resampling.
+- Robot trajectory estimation.
+- Localization accuracy evaluation using RMSE.
+
+### Simulation Results
+
+| Metric | Result |
+|---|---:|
+| Number of particles | 500 |
+| LiDAR rays | 36 |
+| Position RMSE | 0.3855 m |
+| Mean localization error | 0.3067 m |
+| Final localization error | 0.1292 m |
+| MCL and LiDAR unit tests | 17/17 |
+
+### Visualization
+
+![LiDAR-Based Monte Carlo Localization](results/lidar_mcl_simulation.png)
+
+The simulation demonstrates how LiDAR measurements and particle filtering can be combined to estimate the position of a mobile robot in a known environment.
+
+**Note:** This is a simulated localization prototype using a known occupancy grid and synthetic LiDAR measurements. It is not a complete SLAM system or a real-world hardware validation.
 ## Author
 
 **Mohamed Raslen Chebbi**
